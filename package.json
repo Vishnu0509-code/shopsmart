@@ -1,0 +1,14 @@
+{
+  "name": "shopsmart-purchase-optimizer",
+  "version": "1.0.0",
+  "description": "ShopSmart — Smart Purchase Optimizer full-stack web application",
+  "scripts": {
+    "dev": "npm run start:all",
+    "backend": "cd backend && ./venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload",
+    "frontend": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "test:backend": "PYTHONPATH=. backend/venv/bin/pytest backend/tests/test_api.py -v",
+    "start:all": "./start.sh"
+  },
+  "keywords": ["finance", "purchase-optimizer", "spending-tracker", "fastapi", "react", "sqlite"]
+}
